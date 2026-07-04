@@ -25,6 +25,16 @@ The project focuses on designing a relational database, implementing SQL transac
 - pgAdmin
 
 ---
+## ✨ Project Contents
+
+- Database design
+- ER diagram
+- Relational schema
+- SQL schema creation
+- Sample data insertion
+- Database views
+- SQL transactions
+- PostgreSQL implementation
 
 ## ✨ Project Scope
 
@@ -60,10 +70,16 @@ The project demonstrates the use of:
 ## 📂 Repository Structure
 
 ```text
-hotel-management-system-database-design/
+hotel-management-database-design/
 │
-└── report/
-    └── Hotel_Management_System_Database_Report.pdf
+├── report/
+│   └── Hotel_Management_Database_Design_Report.pdf
+│
+└── Database_Management_SQL_Codes/
+    ├── 01_schema.sql
+    ├── 02_seed.sql
+    ├── 03_views.sql
+    └── 04_transactions.sql
 ```
 
 ---
